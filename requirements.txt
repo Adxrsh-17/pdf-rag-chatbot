@@ -1,0 +1,12 @@
+python-dotenv
+pinecone-client
+langgraph
+langchain-core
+langchain-community
+langchain-groq
+llama-index
+llama-index-readers-file
+llama-index-vector-stores-pinecone
+sentence-transformers
+pypdf
+streamlit
